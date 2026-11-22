@@ -3,13 +3,14 @@ title: "Publications"
 citations: 880
 hIndex: 15
 i10Index: 21
-totalPubs: 58
+totalPubs: 59
 retrieved: "2026-10-01"
 bookChapters: |
   1. Marston, H.R., **Prabhu, V.G.**, Ivan, L., Freeman, S., & Earle, S. (2025). [The Impact on Psychological Wellbeing and Loneliness on People Who Self-Reported to Self-Isolate, Being Disabled and Vulnerable During the COVID-19 Pandemic: Findings from an International, Multi-Centered Project](https://oro.open.ac.uk/108798/). In H.R. Marston (Ed.), *Society and Technology: Promoting Well-Being in a Digital Age* (Chapter 11). Cognella.
   1. Stanley, L., & **Prabhu, V.G.** (2025). [Human System Interaction — Interface Design](https://doi.org/10.1201/9781003188377-40). In A.P. Ambler & J.W. Sheppard (Eds.), *Realizing Complex System Design* (1st ed., pp. 441–459). CRC Press.
   1. **Prabhu, V.G.**, Taaffe, K.M. (2024). [Hybrid Modelling Approach Using Reinforcement Learning in Conjunction with Simulation: A Case Study of an Emergency Department](https://doi.org/10.1007/978-3-031-59999-6_12). In Fakhimi, M., Mustafee, N. (Eds.), *Hybrid Modeling and Simulation*. Springer, Cham.
 journals: |
+  1. **Prabhu, V.G.**, Kalatzis, A., Azevedo, R., Takla, H., Basourakos, S.P., & Rohatgi, N. (2026). [From Teleoperation to Autonomous Assistance in Robotic Acute Care Surgery: Levels of Autonomy, the Human Interface, and the Evidence Gap](https://link.springer.com/article/10.1007/s11701-026-04224-5). *Journal of Robotic Surgery*.
   1. **Prabhu, V.G.**, Azevedo, R., Pecheny, Y., Dietrich, A., Pirrallo, R., Rozenblit, J., & Kalidindi, S. (2026). [Adaptive Technologies for Pediatric Emergency Readiness: Cognitive State Sensing, Augmented Reality Guidance, and the Evidence Gap](https://doi.org/10.1007/s40138-026-00359-9). *Current Emergency and Hospital Medicine Reports*.
   1. Marston, H.R., Ivan, L., **Prabhu, V.G.**, & Earle, S. (2026). [Loneliness, Well-Being, and Digital Use during Lockdown in the UK and Romania](https://www.mrjournal.ro/index.php?p=artc&id=1691). *Journal of Media Research*.
   1. Swami, V., Voracek, M., et al. (2026). [Positive Body Image Is a Pathway Between Nature Contact and Life Satisfaction Across 58 Nations](https://doi.org/10.1016/j.envint.2026.110277). *Environment International*.
@@ -75,7 +76,6 @@ workingPapers: |
   1. **Prabhu, V.G.**, & Azevedo, R. (2026). Neuroadaptive Systems in Human-AI Collaboration: Physiological Sensing, Metacognitive Modeling, and Bidirectional Learning. In *Handbook of Hybrid Intelligence: Unlocking the Potential of Human-Machine Collaboration*. (Under review)
   1. **Prabhu, V.G.**, Takla, H., Kalatzis, A., Basourakos, S.P., & Azevedo, R. (2026). A Detailed Application Focusing on Robotic Surgery as a Practical Implementation of Hybrid Intelligence Principles. In *Handbook of Hybrid Intelligence: Unlocking the Potential of Human-Machine Collaboration*. (Under review)
   1. Foster, S., Hegde, S., Ramsay, M., **Prabhu, V.G.**, Taaffe, K., Hobbs, J., Gaafary, C., Jackson, W., & Pirrallo, R. (2026). A Measure of Emergency Physician Workload: Development and Validation of the Disposition Mapping for Physician Sign-Out (D-MAPS). *Annals of Emergency Medicine*. (Under review)
-  1. **Prabhu, V.G.**, Kalatzis, A., Azevedo, R., Takla, H., Basourakos, S.P., & Rohatgi, N. (2026). From Teleoperation to Autonomous Assistance in Robotic Acute Care Surgery: Levels of Autonomy, the Human Interface, and the Evidence Gap. [*Journal of Robotic Surgery*](https://link.springer.com/journal/11701). (In press)
   1. Abrol, S., **Prabhu, V.G.**, Britt, T.W., Fowler, L.A., Taaffe, K.M., Vosika, E.C., Meyer, S.D., Machineni, S., & Hirsh, E.W. (2026). Hours Slept, Not Hours Worked: Predictors of Next-Day Recovery in Emergency Physicians. *npj Biological Timing and Sleep*. (Under review)
 ---
 
