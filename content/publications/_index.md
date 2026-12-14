@@ -78,6 +78,7 @@ workingPapers: |
   1. Foster, S., Hegde, S., Ramsay, M., **Prabhu, V.G.**, Taaffe, K., Hobbs, J., Gaafary, C., Jackson, W., & Pirrallo, R. (2026). A Measure of Emergency Physician Workload: Development and Validation of the Disposition Mapping for Physician Sign-Out (D-MAPS). *Annals of Emergency Medicine*. (Under review)
   1. Abrol, S., **Prabhu, V.G.**, Britt, T.W., Fowler, L.A., Taaffe, K.M., Vosika, E.C., Meyer, S.D., Machineni, S., & Hirsh, E.L. (2026). Hours Slept, Not Hours Worked: Predictors of Next-Day Recovery in Emergency Physicians. *npj Biological Timing and Sleep*. (Under review)
   1. Islam, M.Z., Hirsh, E.L., Taaffe, K.M., Britt, T.W., Meyer, S.D., **Prabhu, V.G.**, Fowler, L.A., Tilman, M., & Pirrallo, R.G. (2026). The Price of Preferred Shifts: Fatigue and Work–Life Trade-offs in Emergency Care. *Journal of Advanced Nursing (JAN)*. (Under review)
+  1. Abrol, S., Islam, M.Z., Hirsh, E.L., Taaffe, K.M., Britt, T.W., Meyer, S.D., Fowler, L.A., Tilman, M., Pirrallo, R.G., & **Prabhu, V.G.** (2026). Evaluating Large Language Models for Inductive Thematic Analysis of Emergency Department Nurses’ Scheduling Perspectives. *Journal of Emergency Nursing (JEN)*. (Under review)
 ---
 
 <!-- Order is fixed: Book Chapters, then Journals, then Conference Proceedings, then Working Papers. Do not reorder. -->
