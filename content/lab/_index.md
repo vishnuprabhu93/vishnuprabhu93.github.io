@@ -22,6 +22,10 @@ currentStudents:
     role: "High school student · 2026–present"
     photo: "/images/students/vihaan-gangupanthulu.jpg"
     brief: "Vihaan Gangupanthulu is a rising junior at Orlando Science High School with three years of competitive robotics experience through FTC and FRC, where he serves as the mechanical design lead. His team has competed at State championships and qualified for the FRC World Championship. He joined the XR BioSim Lab in the summer of 2026 to deepen his research experience in robotics and simulation and is excited to contribute to the lab's ongoing projects."
+  - name: "Varun Somayaji"
+    role: "High school student · 2026–present"
+    photo: "/images/students/varun-somayaji.jpg"
+    brief: "Varun Somayaji is a high school student at Cornerstone Charter Academy and a member of the XR BioSim Lab. He is pursuing a career as a machine learning engineer and is building foundational skills in artificial intelligence, machine learning algorithms, and problem-solving."
 committeeStudents:
   - name: "Md Zahidul Islam"
     program: "Doctoral student in Industrial Engineering"
