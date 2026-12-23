@@ -3,7 +3,7 @@ title: "Publications"
 citations: 915
 hIndex: 16
 i10Index: 22
-totalPubs: 59
+totalPubs: 60
 retrieved: "2026-12-01"
 bookChapters: |
   1. Marston, H.R., **Prabhu, V.G.**, Ivan, L., Freeman, S., & Earle, S. (2025). [The Impact on Psychological Wellbeing and Loneliness on People Who Self-Reported to Self-Isolate, Being Disabled and Vulnerable During the COVID-19 Pandemic: Findings from an International, Multi-Centered Project](https://oro.open.ac.uk/108798/). In H.R. Marston (Ed.), *Society and Technology: Promoting Well-Being in a Digital Age* (Chapter 11). Cognella.
@@ -25,6 +25,7 @@ journals: |
   1. Marston, H.R., **Prabhu, V.G.**, & Ivan, L. (2025). [Understanding Technology Use During the COVID-19 Pandemic Through the Lens of Age-Friendly Cities and Communities: An International, Multi-Centre Study](https://doi.org/10.3390/covid5010007). *COVID*.
   1. Ivan, L., Marston, H.R., **Prabhu, V.G.**, Großschädl, F., Silva, P.A., Buttigieg, S.C., Çalıkoğlu, H.Ö., Bilir-Koca, B., Arslan, H., Kanozia, R., Browning, M.H., Freeman, S., & Earle, S. (2024). [Successful Aging across Middle vs High-Income Countries: An Analysis of the Role of eHealth Literacy Associated with Loneliness and Wellbeing](https://doi.org/10.1093/geront/gnae170). *The Gerontologist*.
   1. Foster, S., Hegde, S., Pirrallo, R., **Prabhu, V.G.**, Taaffe, K., Ramsay, M., & Jackson, B. (2024). [Identifying Emergency Physicians' Strategies for Mitigating Workload Transfers during End-of-Shift Patient Handoffs — A Qualitative Analysis](https://doi.org/10.1016/j.hfh.2024.100088). *Human Factors in Healthcare*.
+  1. Vlake, J.H., Drop, D.L.Q., Van Bommel, J., et al., & RATE-XR Expert Group (including **Prabhu, V.G.**). (2024). [Reporting Guidelines for the Early-Phase Clinical Evaluation of Applications Using Extended Reality: RATE-XR Qualitative Study Guideline](https://doi.org/10.2196/56790). *Journal of Medical Internet Research*.
   1. Swami, V., Tran, U.S., et al. (2024). [Exposure and Connectedness to Natural Environments: An Examination of the Measurement Invariance of the Nature Exposure Scale (NES) and Connectedness to Nature Scale (CNS) Across 65 Nations, 40 Languages, Gender Identities, and Age Groups](https://doi.org/10.1016/j.jenvp.2024.102432). *Journal of Environmental Psychology*.
   1. **Prabhu, V.G.**, Stanley, L., Morgan, R., & Shirley, B. (2024). [Designing and Developing a Nature-Based Virtual Reality with Heart Rate Variability Biofeedback for Surgical Anxiety and Pain Management: Evidence from Total Knee Arthroplasty Patients](https://doi.org/10.1080/13607863.2023.2270442). *Aging & Mental Health*.
   1. **Prabhu, V.G.**, Harper, S., Brignull, C.G., Snider, B., Tanner, S., Adams, K.J., Nisonson, A., Hand, W., & Epling, J.A. (2023). [The Impact of Virtual Reality on Pain and Anxiety during Ultrasound Guided Breast Biopsies: A Randomized Controlled Clinical Trial](https://doi.org/10.1093/jbi/wbad088). *Journal of Breast Imaging*.
