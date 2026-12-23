@@ -18,7 +18,7 @@
         {{ range .Params.currentStudents }}
         <div class="student-card">
           <div class="student-photo">
-            {{ if .photo }}<img src="{{ .photo }}" alt="{{ .name }}">{{ else }}Photo{{ end }}
+            {{ if .photo }}<img src="{{ .photo }}" alt="{{ .name }}"{{ if .wholePhoto }} style="object-fit: contain;"{{ end }}>{{ else }}Photo{{ end }}
           </div>
           <div class="student-name">{{ .name }}</div>
           <div class="student-role">{{ .role }}</div>
