@@ -19,7 +19,7 @@ currentStudents:
     photo: "/images/students/ishita-pathuri.jpg"
     brief: "Ishita Pathuri is a graduate student in Computer Science at the University of Central Florida and a Research Assistant in the XR BioSim Lab. Her research interests include artificial intelligence, machine learning, augmented reality, computer vision, and healthcare-focused AI applications. She is currently contributing to the SMART project, which explores AI-enhanced adaptive pediatric emergency training using AR, multimodal biosensing, and real-time personalized feedback. Her broader experience includes generative AI, retrieval-augmented generation, deep learning, and medical imaging applications."
   - name: "Alina Farooqui"
-    role: "Pre-med volunteer · 2026–present"
+    role: "Pre-med Student · 2026–present"
     photo: "/images/students/alina-farooqui.jpg"
     brief: "Alina Farooqui is a recent graduate of the University of Central Florida, where she earned her degree in Health Sciences. She is pursuing a career in medicine and has a strong interest in clinical research and improving patient outcomes. Her interests include surgical care, infection prevention, and advancing evidence based approaches to patient care. Through her clinical and research experiences, she hopes to continue expanding her knowledge and strengthening her academic foundation as she works toward a career in medicine."
   - name: "Vihaan Gangupanthulu"
